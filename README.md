@@ -35,7 +35,7 @@
 
 ### 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile link
+- LinkedIn: (https://www.linkedin.com/in/reddy-sai-abhiram-2b6099377/)
 - GitHub: https://github.com/YOUR-USERNAME
 
 ---
