@@ -1,5 +1,5 @@
 
-# Hi, I'm Sai Abhiram Reddy 👋
+# Hi, I'm Reddy Sai Abhiram 👋
 
 ### Aspiring Data Analyst | Python Developer | Machine Learning Enthusiast
 
